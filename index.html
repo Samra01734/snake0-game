@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="panel game-panel">
+      <header class="top">
+        <h1>Snake</h1>
+        <div class="stats">
+          <span>Score: <b id="score">0</b></span>
+          <span>High: <b id="high">0</b></span>
+          <span>Time: <b id="time">00:00</b></span>
+        </div>
+      </header>
+      <canvas id="game" width="600" height="600"></canvas>
+    </div>
+
+    <div class="panel control-panel">
+      <button id="start" class="primary">Start</button>
+      <button id="pause">Pause</button>
+      <button id="reset" class="danger">Reset</button>
+
+      <div class="group">
+        <label>Difficulty</label>
+        <select id="difficulty">
+          <option value="130">Easy</option>
+          <option value="90" selected>Normal</option>
+          <option value="60">Hard</option>
+          <option value="40">Extreme</option>
+        </select>
+      </div>
+
+      <div class="group">
+        <label>Grid</label>
+        <select id="grid">
+          <option value="20">20 × 20</option>
+          <option value="25" selected>25 × 25</option>
+          <option value="30">30 × 30</option>
+        </select>
+      </div>
+
+      <div class="toggles">
+        <label><input type="checkbox" id="walls" checked /> Walls</label>
+        <label><input type="checkbox" id="obstacles" /> Obstacles</label>
+      </div>
+
+      <footer>Arrow keys / WASD • Space = Pause</footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
